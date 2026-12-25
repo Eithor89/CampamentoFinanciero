@@ -56,6 +56,9 @@
                 <button id="startButton" class="pixel-btn pixel-btn--primary">
                     ¡COMENZAR LA EXPEDICIÓN!
                 </button>
+                <button id="openLearningWelcome" class="pixel-btn pixel-btn--secondary">
+                    📚 APRENDER ANTES DE EMPEZAR
+                </button>
             </div>
         </div>
     </div>
@@ -133,6 +136,9 @@
                 <button class="pixel-btn pixel-btn--pdf" id="exportJpegBtn">
                         🖼️ Exportar JPEG
                     </button>
+                <button class="pixel-btn pixel-btn--secondary learning-open-btn" id="openLearningDashboard">
+                    📚 APRENDER
+                </button>
             </nav>
 
             <!-- Main dashboard content -->
@@ -276,6 +282,140 @@
             </main>
         </div>
     </div>
+
+    <!-- ==================== PANTALLA 4: RUTA DE APRENDIZAJE ==================== -->
+    <section id="learningScreen" class="screen" aria-labelledby="learningTitle">
+        <div class="learning-layout">
+            <header class="learning-header">
+                <button id="returnFromLearning" class="pixel-btn pixel-btn--secondary">◄ VOLVER</button>
+                <div>
+                    <p class="learning-eyebrow">📚 CUADERNO DE EXPEDICIÓN</p>
+                    <h1 id="learningTitle">Aprende a tu ritmo</h1>
+                    <p>Seis etapas para tomar mejores decisiones con tu dinero, paso a paso.</p>
+                </div>
+            </header>
+
+            <nav class="learning-index pixel-card" aria-label="Etapas de aprendizaje">
+                <a href="#lesson-preparacion">Preparando la expedición</a>
+                <a href="#lesson-base">Estación 1 · Campamento base</a>
+                <a href="#lesson-bosque">Estación 2 · El bosque</a>
+                <a href="#lesson-pasaje">Estación 3 · Pasaje rocoso</a>
+                <a href="#lesson-valle">Estación 4 · Valle de nieve</a>
+                <a href="#lesson-cima">Estación 5 · La cima</a>
+            </nav>
+
+            <main class="learning-lessons">
+                <article class="learning-lesson pixel-card" id="lesson-preparacion">
+                    <div class="lesson-heading">
+                        <span class="lesson-icon">🎒</span>
+                        <div>
+                            <p class="lesson-kicker">ANTES DE SALIR</p>
+                            <h2>Preparando la expedición</h2>
+                        </div>
+                    </div>
+                    <p>Las finanzas personales se construyen con hábitos sostenibles, no con trucos rápidos. Empieza por observar cuánto dinero entra y sale; el método importa menos que poder mantenerlo.</p>
+                    <ul>
+                        <li>Registra tus ingresos y gastos y agrúpalos en categorías.</li>
+                        <li>Al cobrar, reserva primero una cantidad para tus objetivos: «págate a ti primero».</li>
+                        <li>Construye un colchón de seguridad en un lugar líquido y de bajo riesgo.</li>
+                    </ul>
+                    <div class="lesson-goal"><strong>Meta de esta etapa</strong><span>Un colchón equivalente a 3–6 meses de gastos esenciales. La cantidad depende de tu estabilidad laboral, cargas y circunstancias.</span></div>
+                </article>
+
+                <article class="learning-lesson pixel-card" id="lesson-base">
+                    <div class="lesson-heading">
+                        <span class="lesson-icon">🏕️</span>
+                        <div>
+                            <p class="lesson-kicker">ESTACIÓN 1</p>
+                            <h2>Campamento base: entiende tu balance</h2>
+                        </div>
+                    </div>
+                    <p>El balance es una foto de tu situación: <strong>activos − pasivos = patrimonio neto</strong>. El cashflow, en cambio, cuenta el movimiento periódico de ingresos y gastos.</p>
+                    <ul>
+                        <li><strong>Activos:</strong> recursos que tienes, como efectivo, inversiones o bienes.</li>
+                        <li><strong>Pasivos:</strong> deudas y obligaciones pendientes.</li>
+                        <li>Revisa el balance periódicamente y busca aumentar activos y reducir deudas costosas.</li>
+                    </ul>
+                    <div class="lesson-goal"><strong>Hito orientativo</strong><span>Reducir la deuda de corto plazo —especialmente la de tarjetas— hasta que sea inferior a un mes de ingresos. No es una regla universal; prioriza el coste, las condiciones y tu situación.</span></div>
+                </article>
+
+                <article class="learning-lesson pixel-card" id="lesson-bosque">
+                    <div class="lesson-heading">
+                        <span class="lesson-icon">🌲</span>
+                        <div>
+                            <p class="lesson-kicker">ESTACIÓN 2</p>
+                            <h2>El bosque: diseña tu presupuesto</h2>
+                        </div>
+                    </div>
+                    <p>Un presupuesto convierte tus prioridades en un plan. Una forma sencilla de organizarlo es el sistema de las tres F:</p>
+                    <ol>
+                        <li><strong>Fundamentos:</strong> gastos necesarios y recurrentes, como vivienda, suministros, alimentación y transporte.</li>
+                        <li><strong>Fiesta:</strong> ocio, experiencias y donaciones planificadas, para gastar sin culpa dentro de lo presupuestado.</li>
+                        <li><strong>Futuro:</strong> colchón de seguridad, formación, ahorro e inversión. Si tienes deudas costosas, puedes priorizar reducirlas antes de invertir.</li>
+                    </ol>
+                    <p>Como referencia, puedes probar una distribución de 65% para Fundamentos, 20% para Disfrute y 15% para Futuro. No es una regla universal: ajusta los porcentajes a tu situación y revísalos con regularidad. Cuando tengas cubierto el colchón y hayas atendido las deudas prioritarias, puedes orientar Futuro hacia tus inversiones.</p>
+                    <div class="lesson-goal"><strong>Meta de esta etapa</strong><span>Acumular inversiones y activos destinados a cubrir aproximadamente un año de tus gastos. Define qué gastos incluir y recuerda que el valor de las inversiones puede fluctuar.</span></div>
+                </article>
+
+                <article class="learning-lesson pixel-card" id="lesson-pasaje">
+                    <div class="lesson-heading">
+                        <span class="lesson-icon">🪨</span>
+                        <div>
+                            <p class="lesson-kicker">ESTACIÓN 3</p>
+                            <h2>Pasaje rocoso: hábitos y mentalidad</h2>
+                        </div>
+                    </div>
+                    <p>Ahorrar no consiste solo en gastar menos: también es decidir qué merece tu dinero según tus valores y objetivos. Cambiar el entorno y repetir acciones pequeñas puede hacer más fácil mantener un hábito.</p>
+                    <ul>
+                        <li>Automatiza aportaciones realistas y revisa tus gastos sin juzgarte.</li>
+                        <li>Equilibra el disfrute de hoy con la seguridad y las opciones de mañana.</li>
+                        <li>Evita comparar tu progreso con el de otras personas; cada ruta tiene condiciones distintas.</li>
+                    </ul>
+                    <div class="lesson-goal"><strong>Meta de esta etapa</strong><span>Construir una cartera cuyo valor objetivo equivalga a unos diez años de gastos, como hito intermedio; no garantiza que ese capital vaya a durar diez años.</span></div>
+                    <p>Lecturas sugeridas: T. Harv Eker, Morgan Housel (<em>La psicología del dinero</em>) y James Clear (<em>Hábitos atómicos</em>).</p>
+                </article>
+
+                <article class="learning-lesson pixel-card" id="lesson-valle">
+                    <div class="lesson-heading">
+                        <span class="lesson-icon">❄️</span>
+                        <div>
+                            <p class="lesson-kicker">ESTACIÓN 4</p>
+                            <h2>Valle de nieve: aprende a invertir</h2>
+                        </div>
+                    </div>
+                    <p>Invertir implica riesgo. Antes de elegir productos, entiende tu horizonte, diversificación, costes y cuánto podrías soportar ver caer temporalmente. No inviertas dinero que necesitas a corto plazo.</p>
+                    <ul>
+                        <li>Aprende qué son la renta fija, las acciones y los fondos.</li>
+                        <li>Los fondos indexados buscan seguir un índice y suelen tener costes bajos; no eliminan el riesgo de mercado.</li>
+                        <li>Compara comisiones, liquidez, fiscalidad y reglas de traspaso de cada producto en tu país.</li>
+                    </ul>
+                    <div class="lesson-goal"><strong>Meta de esta etapa</strong><span>Estimar tu número FIRE a partir de tus gastos anuales y un plan de retirada prudente. La regla orientativa de 25 veces el gasto anual no es una garantía: impuestos, inflación, rentabilidad y duración del retiro cambian el resultado.</span></div>
+                </article>
+
+                <article class="learning-lesson pixel-card" id="lesson-cima">
+                    <div class="lesson-heading">
+                        <span class="lesson-icon">🏔️</span>
+                        <div>
+                            <p class="lesson-kicker">ESTACIÓN 5</p>
+                            <h2>La cima: planifica cómo vivir de tu patrimonio</h2>
+                        </div>
+                    </div>
+                    <p>Al acercarte a la independencia financiera, el plan no termina: hay que decidir cómo retirar dinero, gestionar años de mercado desfavorables y adaptar el presupuesto a los cambios de vida.</p>
+                    <ul>
+                        <li>Diseña retiradas flexibles y mantén liquidez para gastos previstos.</li>
+                        <li>Infórmate sobre impuestos, productos y obligaciones según tu residencia y normativa vigente.</li>
+                        <li>Revisa el plan periódicamente con profesionales cualificados cuando lo necesites.</li>
+                    </ul>
+                    <div class="lesson-goal"><strong>Meta de esta etapa</strong><span>Un plan sostenible y revisable para financiar tu vida con tus recursos, sin asumir que una rentabilidad futura está garantizada.</span></div>
+                </article>
+            </main>
+
+            <aside class="learning-disclaimer pixel-card">
+                <strong>Una guía educativa, no asesoramiento financiero</strong>
+                <p>Los objetivos, ejemplos y reglas son orientativos. Los resultados dependen de cada persona; comprueba la información vigente y busca asesoramiento profesional para decisiones personales.</p>
+            </aside>
+        </div>
+    </section>
 
     <script src="data/questions.js"></script>
     <script src="script.js"></script>

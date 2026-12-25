@@ -6,9 +6,14 @@
 const welcomeScreen = document.getElementById("welcomeScreen");
 const expeditionScreen = document.getElementById("expeditionScreen");
 const resultScreen = document.getElementById("resultScreen");
+const learningScreen = document.getElementById("learningScreen");
 
 const startButton = document.getElementById("startButton");
 const userNameInput = document.getElementById("userNameInput");
+const openLearningWelcome = document.getElementById("openLearningWelcome");
+const openLearningDashboard = document.getElementById("openLearningDashboard");
+const returnFromLearning = document.getElementById("returnFromLearning");
+let previousScreen = welcomeScreen;
 
 // Elementos Expedición
 const questionForm = document.getElementById("questionForm");
@@ -77,6 +82,21 @@ userNameInput.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
         startExpedition();
     }
+});
+
+function showLearning(fromScreen) {
+    previousScreen = fromScreen;
+    [welcomeScreen, expeditionScreen, resultScreen].forEach(screen => screen.classList.remove("active"));
+    learningScreen.classList.add("active");
+    window.scrollTo(0, 0);
+}
+
+openLearningWelcome.addEventListener("click", () => showLearning(welcomeScreen));
+openLearningDashboard.addEventListener("click", () => showLearning(resultScreen));
+returnFromLearning.addEventListener("click", () => {
+    learningScreen.classList.remove("active");
+    previousScreen.classList.add("active");
+    window.scrollTo(0, 0);
 });
 
 // ==========================================
