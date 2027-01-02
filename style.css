@@ -510,6 +510,24 @@ body.is-exporting .dashboard-main {
     background: linear-gradient(180deg, #0d1b2a 0%, #1e3a5f 240px, var(--parchment) 240px);
 }
 
+.legal-footer {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    padding: 10px 16px;
+    border-top: 2px solid rgba(255, 215, 0, .35);
+    background: var(--sky-deep);
+    color: var(--text-muted);
+    font-family: var(--font-retro);
+    font-size: 14px;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.legal-footer p {
+    margin: 2px 0;
+}
+
 .learning-layout {
     width: min(100%, 980px);
     margin: 0 auto;
